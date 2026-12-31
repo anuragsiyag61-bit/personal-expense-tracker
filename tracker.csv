@@ -1,0 +1,21 @@
+ID,DATE,CATEGORY,DESCRIPTION,AMOUNT
+1,2026-12-01,Food,Breakfast,120
+2,2026-12-02,Transport,Bus ticket,40
+3,2026-12-03,Shopping,T-shirt,799
+4,2026-12-04,Food,Lunch,180
+5,2026-12-05,Education,Python book,450
+6,2026-12-06,Transport,Auto fare,100
+7,2026-12-07,Entertainment,Movie ticket,250
+8,2026-12-08,Food,Dinner,220
+9,2026-12-09,Health,Medicine,150
+10,2026-12-10,Shopping,Notebook,80
+11,2026-12-11,Food,Breakfast,90
+12,2026-12-12,Transport,Bus pass,300
+13,2026-12-13,Education,Online course,999
+14,2026-12-14,Food,Lunch,160
+15,2026-12-15,Entertainment,Game purchase,499
+16,2026-12-16,Shopping,Jeans,1200
+17,2026-12-17,Food,Dinner,250
+18,2026-12-18,Transport,Petrol,500
+19,2026-12-19,Health,Doctor consultation,400
+20,2026-12-20,Education,Stationery,200
